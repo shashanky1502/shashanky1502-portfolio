@@ -1,0 +1,692 @@
+/*-----------------------------------*\
+  #neobrutal.css
+  Neobrutalist theme layered on top of style.css.
+  Remove its <link> in index.html to go back to the dark theme.
+\*-----------------------------------*/
+
+:root {
+  --nb-bg: #fbf6ec;
+  --nb-grid: rgba(17, 17, 17, 0.06);
+  --nb-surface: #ffffff;
+  --nb-ink: #111111;
+  --nb-muted: #3d3d3d;
+  --nb-yellow: #ffd84d;
+  --nb-yellow-hover: #ffcb1f;
+  --nb-peach: #ffd8b5;
+  --nb-blue: #c6dcff;
+  --nb-mint: #c8f0d2;
+  --nb-pink: #ffc9de;
+
+  --nb-border: 2.5px solid var(--nb-ink);
+  --nb-radius: 10px;
+  --nb-shadow: 5px 5px 0 var(--nb-ink);
+  --nb-shadow-sm: 3px 3px 0 var(--nb-ink);
+  --nb-shadow-lg: 8px 8px 0 var(--nb-ink);
+
+  --ff-display: 'Archivo Black', 'Arial Black', sans-serif;
+  --ff-body: 'Space Grotesk', 'Poppins', sans-serif;
+
+  /* re-point the old tokens so leftover rules read correctly on light */
+  --white-1: var(--nb-ink);
+  --white-2: var(--nb-ink);
+  --light-gray: var(--nb-muted);
+  --light-gray-70: #5c5c5c;
+  --orange-yellow-crayola: var(--nb-ink);
+  --vegas-gold: var(--nb-ink);
+  --jet: var(--nb-ink);
+  --onyx: var(--nb-surface);
+  --eerie-black-1: var(--nb-surface);
+  --eerie-black-2: var(--nb-surface);
+  --smoky-black: var(--nb-bg);
+}
+
+/* ---------- base ---------- */
+
+html { font-family: var(--ff-body); }
+
+body {
+  background-color: var(--nb-bg);
+  background-image:
+    linear-gradient(var(--nb-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--nb-grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: var(--nb-ink);
+}
+
+::selection { background: var(--nb-yellow); color: var(--nb-ink); }
+
+:focus-visible { outline: 3px solid var(--nb-ink); outline-offset: 3px; }
+
+.h2, .h3, .h4, .h5 { color: var(--nb-ink); }
+
+.h2, .h3 {
+  font-family: var(--ff-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+.h4 { font-weight: 700; }
+
+/* ---------- panels ---------- */
+
+.sidebar,
+article {
+  background: var(--nb-surface);
+  border: var(--nb-border);
+  border-radius: var(--nb-radius);
+  box-shadow: var(--nb-shadow-lg);
+}
+
+.separator {
+  height: 0;
+  background: none;
+  border-top: 2px dashed var(--nb-ink);
+}
+
+.icon-box {
+  background: var(--nb-yellow);
+  border: 2px solid var(--nb-ink);
+  border-radius: 8px;
+  color: var(--nb-ink);
+  box-shadow: var(--nb-shadow-sm);
+}
+
+.icon-box::before { display: none; }
+
+/* section titles: big heading with a yellow block under it */
+.article-title::after {
+  width: 56px;
+  height: 8px;
+  background: var(--nb-yellow);
+  border: 2px solid var(--nb-ink);
+  border-radius: 0;
+}
+
+/* ---------- sidebar ---------- */
+
+.avatar-box img {
+  border: var(--nb-border);
+  border-radius: var(--nb-radius);
+  box-shadow: var(--nb-shadow);
+}
+
+.info-content .name {
+  font-family: var(--ff-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+.info-content .title {
+  color: var(--nb-ink);
+  background: var(--nb-yellow);
+  border: 2px solid var(--nb-ink);
+  border-radius: 4px;
+  box-shadow: 2px 2px 0 var(--nb-ink);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.info-content .title:nth-of-type(3) { background: var(--nb-blue); }
+.info-content .title:nth-of-type(4) { background: var(--nb-mint); }
+
+.info_more-btn {
+  top: -2px;
+  right: -2px;
+  background: var(--nb-yellow);
+  color: var(--nb-ink);
+  border: 2px solid var(--nb-ink);
+  border-radius: 0 var(--nb-radius) 0 var(--nb-radius);
+  box-shadow: none;
+  font-weight: 700;
+}
+
+.info_more-btn::before { display: none; }
+
+.info_more-btn:hover,
+.info_more-btn:focus { background: var(--nb-yellow-hover); }
+
+.contact-title {
+  color: var(--nb-ink);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.contact-info :is(.contact-link, time, address) { color: var(--nb-muted); }
+
+.contact-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.social-item .social-link {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  background: var(--nb-surface);
+  color: var(--nb-ink);
+  border: 2px solid var(--nb-ink);
+  border-radius: 8px;
+  box-shadow: var(--nb-shadow-sm);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.social-item .social-link:hover {
+  color: var(--nb-ink);
+  background: var(--nb-yellow);
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--nb-ink);
+}
+
+/* ---------- navbar ---------- */
+
+.navbar {
+  background: var(--nb-surface);
+  backdrop-filter: none;
+  border: var(--nb-border);
+  box-shadow: 0 -4px 0 var(--nb-ink);
+}
+
+.navbar-list { padding: 8px 10px; gap: 6px; }
+
+.navbar-link {
+  color: var(--nb-ink);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 10px 12px;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.navbar-link:hover,
+.navbar-link:focus { color: var(--nb-ink); border-color: var(--nb-ink); }
+
+.navbar-link.active {
+  color: var(--nb-ink);
+  background: var(--nb-yellow);
+  border-color: var(--nb-ink);
+  box-shadow: 2px 2px 0 var(--nb-ink);
+}
+
+/* ---------- about ---------- */
+
+.about-text { color: var(--nb-muted); font-weight: 400; }
+
+.about-text strong {
+  color: var(--nb-ink);
+  background: var(--nb-yellow);
+  padding: 0 4px;
+}
+
+.service-item {
+  background: var(--nb-peach);
+  border: var(--nb-border);
+  border-radius: var(--nb-radius);
+  box-shadow: var(--nb-shadow);
+}
+
+.service-item::before { display: none; }
+.service-item:nth-child(2) { background: var(--nb-blue); }
+.service-item:nth-child(3) { background: var(--nb-mint); }
+.service-item:nth-child(4) { background: var(--nb-pink); }
+
+.service-icon-box img {
+  background: var(--nb-surface);
+  border: 2px solid var(--nb-ink);
+  border-radius: 8px;
+  padding: 6px;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.service-item-text { color: var(--nb-ink); font-weight: 400; }
+
+.experience-text { color: var(--nb-muted); font-weight: 400; }
+
+.content-card {
+  background: var(--nb-surface);
+  border: var(--nb-border);
+  border-radius: var(--nb-radius);
+  box-shadow: var(--nb-shadow);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.content-card::before { display: none; }
+
+.content-card:hover {
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0 var(--nb-ink);
+}
+
+.content-card:active {
+  transform: translate(5px, 5px);
+  box-shadow: 0 0 0 var(--nb-ink);
+}
+
+.testimonials-avatar-box {
+  background: var(--nb-surface);
+  border: 2px solid var(--nb-ink);
+  box-shadow: var(--nb-shadow-sm);
+  overflow: hidden;
+}
+
+.testimonials-item-title { font-family: var(--ff-display); font-weight: 400; text-transform: uppercase; }
+
+.testimonials-text { color: var(--nb-muted); font-weight: 400; }
+
+/* experience modal */
+
+.overlay { background: var(--nb-ink); }
+.overlay.active { opacity: 0.55; }
+
+.testimonials-modal {
+  background: var(--nb-surface);
+  border: var(--nb-border);
+  border-radius: var(--nb-radius);
+  box-shadow: var(--nb-shadow-lg);
+}
+
+.modal-close-btn {
+  background: var(--nb-yellow);
+  color: var(--nb-ink);
+  border: 2px solid var(--nb-ink);
+  box-shadow: 2px 2px 0 var(--nb-ink);
+  opacity: 1;
+}
+
+.modal-avatar-box {
+  background: var(--nb-surface);
+  border: 2px solid var(--nb-ink);
+  box-shadow: var(--nb-shadow-sm);
+  overflow: hidden;
+}
+
+.modal-img-wrapper > img { filter: brightness(0); opacity: 0.85; }
+
+.modal-content p { color: var(--nb-muted); font-weight: 400; }
+
+/* skills (about + resume) */
+
+.clients-item,
+.Resume-skill-item {
+  background: var(--nb-surface);
+  border: var(--nb-border);
+  border-radius: var(--nb-radius);
+  box-shadow: var(--nb-shadow);
+  -webkit-box-shadow: var(--nb-shadow);
+}
+
+.Resume-skill-item:hover {
+  background: var(--nb-yellow);
+  box-shadow: var(--nb-shadow);
+}
+
+.clients-item:nth-child(4n+2) { background: var(--nb-peach); }
+.clients-item:nth-child(4n+3) { background: var(--nb-blue); }
+.clients-item:nth-child(4n+4) { background: var(--nb-mint); }
+
+.skill-name {
+  color: var(--nb-ink);
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ---------- resume ---------- */
+
+.timeline-item-title { color: var(--nb-ink); font-weight: 700; }
+
+.timeline-list span { color: var(--nb-ink); font-weight: 600; }
+
+.timeline-text { color: var(--nb-muted); font-weight: 400; }
+
+.timeline-item:not(:last-child)::before { width: 2px; background: var(--nb-ink); }
+
+.timeline-item::after {
+  background: var(--nb-yellow);
+  border: 2px solid var(--nb-ink);
+  box-shadow: none;
+  width: 12px;
+  height: 12px;
+  left: -35px;
+  top: 3px;
+}
+
+.Download-resume {
+  display: inline-block;
+  background: var(--nb-yellow);
+  border: var(--nb-border);
+  border-radius: 8px;
+  box-shadow: var(--nb-shadow);
+  padding: 12px 22px;
+  margin: 0 0 28px;
+}
+
+.Download-resume:hover { background: var(--nb-yellow-hover); }
+
+.Download-resume-btn {
+  color: var(--nb-ink);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* resume skills, grouped */
+
+.skill-groups {
+  display: grid;
+  gap: 28px;
+  margin-top: 6px;
+}
+
+.skill-group-title {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 4px 12px;
+  background: var(--nb-yellow);
+  border: 2px solid var(--nb-ink);
+  border-radius: 4px;
+  box-shadow: 2px 2px 0 var(--nb-ink);
+  font-family: var(--ff-display);
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.skill-group--frontend  .skill-group-title { background: var(--nb-blue); }
+.skill-group--backend   .skill-group-title { background: var(--nb-peach); }
+.skill-group--cms       .skill-group-title { background: var(--nb-pink); }
+.skill-group--databases .skill-group-title { background: var(--nb-mint); }
+.skill-group--tools     .skill-group-title { background: var(--nb-yellow); }
+.skill-group--ai        .skill-group-title { background: #dccbff; }
+
+.skill-groups .skill-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0 6px 6px 0;
+  overflow: visible;
+  align-items: stretch;
+}
+
+.skill .title-wrapper { gap: 15px; margin-bottom: 20px; }
+
+.skill-groups .Resume-skill-item {
+  min-width: 0;
+  padding: 14px 8px 12px;
+  justify-content: flex-start;
+}
+
+.skill-groups .Resume-skill-item img {
+  width: 54px;
+  height: 54px;
+  padding: 6px;
+  object-fit: contain;
+}
+
+.skill-groups .skill-name {
+  font-size: 12px;
+  line-height: 1.25;
+  text-align: center;
+}
+
+/* education logos */
+
+.timeline-title-with-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.timeline-list .timeline-title-with-logo .timeline-title-text {
+  color: var(--nb-ink);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.timeline-logo {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  padding: 2px;
+  background: var(--nb-surface);
+  border: 2px solid var(--nb-ink);
+  border-radius: 50%;
+  box-shadow: 2px 2px 0 var(--nb-ink);
+  object-fit: contain;
+}
+
+/* keep the timeline dot level with the title when a logo makes it taller */
+.timeline-item:has(.timeline-logo)::after { top: 15px; }
+
+/* ---------- projects ---------- */
+
+.blog-post-item > a {
+  background: var(--nb-surface);
+  border: var(--nb-border);
+  border-radius: var(--nb-radius);
+  box-shadow: var(--nb-shadow);
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.blog-post-item > a::before { display: none; }
+
+.blog-post-item > a:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 var(--nb-ink);
+}
+
+.blog-banner-box {
+  border-radius: 0;
+  border-bottom: var(--nb-border);
+}
+
+.blog-post-item > a:hover .blog-banner-box img { transform: scale(1.04); }
+
+.blog-meta .blog-category {
+  color: var(--nb-ink);
+  background: var(--nb-yellow);
+  border: 2px solid var(--nb-ink);
+  border-radius: 4px;
+  padding: 0 8px;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.blog-meta time { color: var(--nb-muted); font-weight: 500; }
+
+.blog-meta .dot { background: var(--nb-ink); }
+
+.blog-item-title { font-family: var(--ff-display); font-weight: 400; text-transform: uppercase; }
+
+.blog-post-item > a:hover .blog-item-title { color: var(--nb-ink); }
+
+.blog-text { color: var(--nb-muted); font-weight: 400; }
+
+.Project-btn { justify-content: flex-start; gap: 14px; }
+
+.Preview-btn,
+.Gitub-btn {
+  color: var(--nb-ink);
+  background: var(--nb-yellow);
+  border: var(--nb-border);
+  border-radius: 8px;
+  box-shadow: var(--nb-shadow-sm);
+  -webkit-box-shadow: var(--nb-shadow-sm);
+  padding: 10px 18px;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.Gitub-btn { background: var(--nb-surface); }
+
+.Preview-btn:hover,
+.Gitub-btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--nb-ink);
+  -webkit-box-shadow: 1px 1px 0 var(--nb-ink);
+}
+
+/* ---------- contact ---------- */
+
+.location-text { color: var(--nb-ink); font-weight: 700; }
+.location-icon { color: var(--nb-ink); }
+
+.mapbox {
+  border: var(--nb-border);
+  border-radius: var(--nb-radius);
+  box-shadow: var(--nb-shadow);
+}
+
+.mapbox iframe { filter: grayscale(1) contrast(1.1); }
+
+.form-btn {
+  background: var(--nb-yellow);
+  color: var(--nb-ink);
+  border: var(--nb-border);
+  border-radius: 8px;
+  box-shadow: var(--nb-shadow);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.form-btn::before { display: none; }
+
+.form-btn:hover {
+  background: var(--nb-yellow-hover);
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0 var(--nb-ink);
+}
+
+/* ---------- scrollbars ---------- */
+
+.has-scrollbar::-webkit-scrollbar-track { background: var(--nb-surface); border: 1px solid var(--nb-ink); }
+.has-scrollbar::-webkit-scrollbar-thumb { background: var(--nb-ink); }
+
+@media (max-width: 579px) {
+  .info-content { padding-right: 26px; }
+  .info-content .name { font-size: 16px; letter-spacing: 0; }
+  .info-content .title { font-size: 10px; padding: 3px 8px; }
+}
+
+@media (min-width: 580px) {
+  .info_more-btn { top: -2px; right: -2px; }
+}
+
+@media (min-width: 1024px) {
+  .navbar {
+    top: -2px;
+    right: -2px;
+    border-radius: 0 var(--nb-radius) 0 var(--nb-radius);
+    box-shadow: none;
+  }
+  .navbar-list { padding: 8px 12px; gap: 8px; }
+}
+
+@media (min-width: 1250px) {
+  .info-content .name { font-size: 21px; letter-spacing: 0; }
+
+  body::-webkit-scrollbar-track { background: var(--nb-bg); }
+  body::-webkit-scrollbar-thumb {
+    background: var(--nb-ink);
+    border: 5px solid var(--nb-bg);
+    box-shadow: none;
+  }
+  body::-webkit-scrollbar-thumb:hover { background: #333; }
+}
+
+/* ---------- pressed hover (everywhere with a hard shadow) ----------
+   Uses the `translate` property, not `transform`, so it also works on the
+   cards that vanilla-tilt rotates with an inline transform. */
+
+.content-card,
+.blog-post-item > a,
+.service-item,
+.clients-item,
+.Resume-skill-item,
+.Download-resume,
+.social-item .social-link,
+.Preview-btn,
+.Gitub-btn,
+.form-btn,
+.modal-close-btn,
+.navbar-link.active {
+  transition: translate 0.12s ease, box-shadow 0.12s ease, background 0.15s ease;
+}
+
+/* large shadow (5px): sink 3px, then flat on click */
+.content-card:hover,
+.blog-post-item > a:hover,
+.service-item:hover,
+.clients-item:hover,
+.Resume-skill-item:hover,
+.Download-resume:hover,
+.form-btn:hover {
+  translate: 3px 3px;
+  box-shadow: 2px 2px 0 var(--nb-ink);
+  -webkit-box-shadow: 2px 2px 0 var(--nb-ink);
+}
+
+.content-card:active,
+.blog-post-item > a:active,
+.service-item:active,
+.clients-item:active,
+.Resume-skill-item:active,
+.Download-resume:active,
+.form-btn:active {
+  translate: 5px 5px;
+  box-shadow: 0 0 0 var(--nb-ink);
+  -webkit-box-shadow: 0 0 0 var(--nb-ink);
+}
+
+/* small shadow (3px): sink 2px, then flat on click */
+.social-item .social-link:hover,
+.Preview-btn:hover,
+.Gitub-btn:hover {
+  translate: 2px 2px;
+  box-shadow: 1px 1px 0 var(--nb-ink);
+  -webkit-box-shadow: 1px 1px 0 var(--nb-ink);
+}
+
+.social-item .social-link:active,
+.Preview-btn:active,
+.Gitub-btn:active,
+.modal-close-btn:active,
+.navbar-link.active:active {
+  translate: 2px 2px;
+  box-shadow: 0 0 0 var(--nb-ink);
+  -webkit-box-shadow: 0 0 0 var(--nb-ink);
+}
+
+.modal-close-btn:hover,
+.navbar-link.active:hover {
+  translate: 1px 1px;
+  box-shadow: 1px 1px 0 var(--nb-ink);
+}
+
+/* drop the old transform-based moves so the two don't add up */
+.content-card:hover,
+.content-card:active,
+.blog-post-item > a:hover,
+.social-item .social-link:hover,
+.Preview-btn:hover,
+.Gitub-btn:hover,
+.form-btn:hover { transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .clients-list { animation: none; }
+}

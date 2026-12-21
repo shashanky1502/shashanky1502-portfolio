@@ -1,0 +1,1462 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shashank Yadav - Personal Portfolio</title>
+
+    <!--
+    - favicon
+  -->
+    <link
+      rel="shortcut icon"
+      href="./assets/images/logo.ico"
+      type="image/x-icon"
+    />
+    <link href='https://fonts.googleapis.com/css?family=Lato|Roboto:400,900' rel='stylesheet' type='text/css'>
+
+    <!--
+    - custom css link
+  -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <!--
+    - google font link
+  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/neobrutal.css" />
+
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6RW2V2LY05"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6RW2V2LY05');
+</script>
+  </head>
+
+  <body>
+    <!--
+    - #MAIN
+  -->
+
+    <main>
+      <!--
+      - #SIDEBAR
+    -->
+
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <div class="avatar-img-box">
+              <img
+                src="./assets/images/shanky.jpeg"
+                alt="Shashank Yadav"
+                width="80"
+              />
+            </div>
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name" title="Shashank Yadav">Shashank Yadav</h1>
+
+            <p class="title">SDE @Konrad</p>
+            <p class="title">Ex - SDE Intern @Ninjacart</p>
+            <p class="title">DTU 2024 ECE</p>
+          </div>
+
+          <button class="info_more-btn" data-sidebar-btn>
+            <span>Show Contacts</span>
+
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info_more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a href="mailto:shashanky1502@gmail.com" class="contact-link"
+                  >shashanky1502@gmail.com</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="phone-portrait-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Phone</p>
+
+                <a href="tel:+918700708044" class="contact-link"
+                  >+91-8700708044</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="logo-linkedin"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">linkedin</p>
+
+                <a
+                  href="https://www.linkedin.com/in/shashankyadav1502"
+                  class="contact-link"
+                  target="_blank"
+                  >shashankyadav1502</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Location</p>
+
+                <address>Delhi, India</address>
+              </div>
+            </li>
+          </ul>
+
+          <div class="separator"></div>
+
+          <ul class="social-list">
+            <li class="social-item">
+              <a
+                href="https://www.linkedin.com/in/shashankyadav1502"
+                class="social-link"
+                target="_blank"
+              >
+                <ion-icon name="logo-linkedin"></ion-icon>
+              </a>
+            </li>
+
+            <li class="social-item">
+              <a
+                href="https://twitter.com/shashanky1502"
+                class="social-link"
+                target="_blank"
+              >
+                <ion-icon name="logo-twitter"></ion-icon>
+              </a>
+            </li>
+
+            <li class="social-item">
+              <a
+                href="https://github.com/shashanky1502"
+                class="social-link"
+                target="_blank"
+              >
+                <ion-icon name="logo-github"></ion-icon>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!--
+      - #main-content
+    -->
+
+      <div class="main-content">
+        <!--
+        - #NAVBAR
+      -->
+
+        <nav class="navbar">
+          <ul class="navbar-list">
+            <li class="navbar-item">
+              <button class="navbar-link active" data-nav-link data-tilt>About</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Resume</button>
+            </li>
+
+            <!-- <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Portfolio</button>
+            </li> -->
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Projects</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Contact</button>
+            </li>
+          </ul>
+        </nav>
+
+        <!--
+        - #ABOUT
+      -->
+
+        <article class="about active" data-page="about">
+          <header>
+            <h2 class="h2 article-title">About me</h2>
+          </header>
+
+          <section class="about-text">
+            <p>
+              <strong> Greetings!</strong>
+              <br />
+              I'm Shashank Yadav, a dedicated Software Development Engineer
+              (SDE) based in New Delhi, India. With a Bachelor's degree in
+              Electronics and Communication Engineering and minor in Computer
+              Engineering from Delhi Technological University (DTU), I bring a
+              passion for technology and innovation to every project I
+              undertake.
+            </p>
+
+            <p>
+              Let's connect and explore opportunities to collaborate on exciting
+              projects!
+            </p>
+          </section>
+
+          <!--
+          - service
+        -->
+
+          <section class="service">
+  <h3 class="h3 service-title">What I Do</h3>
+
+  <ul class="service-list">
+
+    <li class="service-item" data-tilt data-tilt-axis="x">
+      <div class="service-icon-box">
+        <img
+          src="./assets/images/node-logo.svg"
+          alt="Backend development"
+          width="40"
+        />
+      </div>
+
+      <div class="service-content-box">
+        <h4 class="h4 service-item-title">Backend Development</h4>
+
+        <p class="service-item-text">
+          Design and build scalable, secure, and maintainable backend systems
+          using Java, Spring Boot, Node.js, and NestJS. Experienced in RESTful
+          APIs, authentication, database design, and performance optimization.
+        </p>
+      </div>
+    </li>
+
+    <li class="service-item" data-tilt data-tilt-axis="x">
+      <div class="service-icon-box">
+        <img
+          src="./assets/images/front-end.webp"
+          alt="Frontend development"
+          width="40"
+        />
+      </div>
+
+      <div class="service-content-box">
+        <h4 class="h4 service-item-title">Frontend Development</h4>
+
+        <p class="service-item-text">
+          Develop responsive, accessible, and modern user interfaces with React
+          and Next.js, focusing on clean architecture, performance, and seamless
+          user experiences.
+        </p>
+      </div>
+    </li>
+
+    <li class="service-item" data-tilt data-tilt-axis="x">
+      <div class="service-icon-box">
+        <img
+          src="./assets/images/icon-dev.svg"
+          alt="Full-stack development"
+          width="40"
+        />
+      </div>
+
+      <div class="service-content-box">
+        <h4 class="h4 service-item-title">Full-Stack Development</h4>
+
+        <p class="service-item-text">
+          Build end-to-end web applications by combining robust backend services
+          with intuitive frontend interfaces. Experienced with cloud deployment,
+          CI/CD, and relational databases.
+        </p>
+      </div>
+    </li>
+
+    <li class="service-item" data-tilt data-tilt-axis="x">
+      <div class="service-icon-box">
+        <img
+          src="./assets/images/leetcode.png"
+          alt="Data structures and algorithms"
+          width="40"
+        />
+      </div>
+
+      <div class="service-content-box">
+        <h4 class="h4 service-item-title">
+          Problem Solving & DSA
+        </h4>
+
+        <p class="service-item-text">
+          Regularly solve algorithmic challenges to strengthen problem-solving,
+          data structures, algorithms, and coding interview skills, with a
+          focus on writing efficient and optimized solutions.
+        </p>
+      </div>
+    </li>
+
+  </ul>
+</section>
+
+          <!--
+          - Experience
+        -->
+
+          <section class="testimonials">
+            <h3 class="h3 testimonials-title">Experience</h3>
+            <p class="experience-text">
+              Click on the company logo to know more about my experience.
+            </p>
+
+            <ul class="testimonials-list has-scrollbar">
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="./assets/images/konrad.svg"
+                      alt="Konrad"
+                      data-testimonials-avatar
+                      id="konrad"
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    Konrad
+                  </h4>
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      Software Developer 1 <br />
+                      Dec 2024 – Present Gurugram, India
+                      <br />
+                      • Developed and maintained core features for a customer-facing web application of a major Canadian financial services client, serving millions of customers across 30+ countries, using Java and React.
+                      <br />
+                      • Owned the site-wide search and discovery experience end to end, delivering persona-specific, machine learning driven query suggestions across multiple user personas to improve search relevance and user experience.
+                      <br />
+                      • Contributed to migrating the client's platform from on-premise infrastructure to the cloud, updating Java components and integrations for the new environment.
+                      <br />
+                      • Developed Java REST endpoints integrating a third-party fund data provider, exposing clean JSON APIs that power the fund listing and fund detail pages for investors.
+                      <br />
+                      • Built reusable React UI components and interactive Highcharts visualizations to display fund performance and pricing data, while resolving legacy issues and enhancing existing features.
+                      <br />
+                      • Tech used: Java, Spring Boot, React, REST APIs, PostgreSQL, Git, Docker
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="./assets/images/ninjacart.jpg"
+                      alt="Ninjacart"
+                      data-testimonials-avatar
+                      id="ninjacart"
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    Ninjacart
+                  </h4>
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      SDE Intern <br />
+                      Jan 2024 – Feb 2024 Bengaluru, Karnataka
+                      <br />
+                      • Developed an Ad Network Aggregator platform enabling seamless integration with major ad servers like Revive (open-source) and ad networks such as Google Ads and Facebook Ads.
+                      <br />
+                      • Implemented RESTful APIs to ensure effective communication between our ad platform and external servers, supporting a diverse range of advertising options.
+                      <br />
+                      • Enhanced ad management and tracking, providing startups with a centralized solution for multi-network campaign optimization.
+                      <br />
+                      • Tech used: NestJS, TypeScript, Node.js, Express.js, MySQL, React.js, Revive Ad Server
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="./assets/images/devTown.png"
+                      alt="DevTown"
+                      data-testimonials-avatar
+                      id="devTown"
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    DevTown
+                  </h4>
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      Full Stack Web Development Intern <br />
+                      Dec 2022 – Jan 2023 Remote
+                      <br />
+                      • Worked with the team on the design, development, and
+                      Integration of API. • Optimised the Existing Code using
+                      Redux to eliminate multiplelevel props drilling.
+                      <br />
+                      • Worked on API Integration, Designing and Creating New
+                      Components Using ReactJS, React Styled Components.
+                    </p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <!--
+          - testimonials modal
+        -->
+
+          <div class="modal-container" data-modal-container>
+            <div class="overlay" data-overlay></div>
+
+            <section class="testimonials-modal">
+              <button class="modal-close-btn" data-modal-close-btn>
+                <ion-icon name="close-outline"></ion-icon>
+              </button>
+
+              <div class="modal-img-wrapper">
+                <figure class="modal-avatar-box">
+                  <img
+                    src="./assets/images/avatar-1.png"
+                    alt="Daniel lewis"
+                    width="80"
+                    data-modal-img
+                  />
+                </figure>
+
+                <img src="./assets/images/icon-quote.svg" alt="quote icon" />
+              </div>
+
+              <div class="modal-content">
+                <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
+
+                <div data-modal-text>
+                  <p>
+                    Richard was hired to create a corporate identity. We were
+                    very pleased with the work done. She has a lot of experience
+                    and is very concerned about the needs of client. Lorem ipsum
+                    dolor sit amet, ullamcous cididt consectetur adipiscing
+                    elit, seds do et eiusmod tempor incididunt ut laborels
+                    dolore magnarels alia.
+                  </p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+        </article>
+
+        <!--
+        - #RESUME
+      -->
+
+        <article class="resume" data-page="resume">
+          <header>
+            <h2 class="h2 article-title">Resume</h2>
+          </header>
+
+            <div class="Download-resume" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+            <a href="https://drive.google.com/file/d/16T0qiHke5xJIoJ0o4PTXw1thEdacRXNc/view" target="_blank">
+              <button class="Download-resume-btn">
+                </ion-icon>Download Resume.PDF <ion-icon name="download-outline"></ion-icon></button>
+            </a>
+          </div>
+          <br>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Education</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title timeline-title-with-logo">
+                  <img class="timeline-logo" src="./assets/images/dtu-logo.png" alt="Delhi Technological University logo" width="36" height="36" />
+                  <span class="timeline-title-text">Delhi Technological University, New Delhi</span>
+                </h4>
+
+                <span>2020 — 2024</span>
+
+                <p class="timeline-text">
+                  B.Tech (Electronics and Communication Engineering) + Minor in
+                  Computer Engineering
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title timeline-title-with-logo">
+                  <img class="timeline-logo" src="./assets/images/afbbs-logo.png" alt="Air Force Bal Bharati School logo" width="36" height="36" />
+                  <span class="timeline-title-text">Air Force Bal Bharti School, New Delhi</span>
+                </h4>
+
+                <span>2019 — 2020</span>
+
+                <p class="timeline-text">CBSE Class XII (PCM)</p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="briefcase-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Experience</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Software Developer 1 (Dec 2024 – Present)
+                </h4>
+
+                <span
+                  >Konrad <br />
+                  Gurugram, India</span
+                >
+
+                <p class="timeline-text">
+                  • Developed and maintained core features for a customer-facing web application of a major Canadian financial services client, serving millions of customers across 30+ countries, using Java and React.<br />
+                  • Owned the site-wide search and discovery experience end to end, delivering persona-specific, machine learning driven query suggestions across multiple user personas to improve search relevance and user experience.<br />
+                  • Contributed to migrating the client's platform from on-premise infrastructure to the cloud, updating Java components and integrations for the new environment.<br />
+                  • Developed Java REST endpoints integrating a third-party fund data provider, exposing clean JSON APIs that power the fund listing and fund detail pages for investors.<br />
+                  • Built reusable React UI components and interactive Highcharts visualizations to display fund performance and pricing data, while resolving legacy issues and enhancing existing features.<br />
+                  • Tech used: Java, Spring Boot, React, REST APIs, PostgreSQL, Git, Docker
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  SDE Intern (Jan 2024 – Feb 2024)
+                </h4>
+
+                <span
+                  >Ninjacart <br />
+                  Bengaluru, Karnataka</span
+                >
+
+                <p class="timeline-text">
+                  • Developed an Ad Network Aggregator platform enabling seamless integration with major ad servers like Revive (open-source) and ad networks such as Google Ads and Facebook Ads.<br />
+                  • Implemented RESTful APIs to ensure effective communication between our ad platform and external servers, supporting a diverse range of advertising options.<br />
+                  • Enhanced ad management and tracking, providing startups with a centralized solution for multi-network campaign optimization.<br />
+                  • Tech used: NestJS, TypeScript, Node.js, Express.js, MySQL, React.js, Revive Ad Server
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Full Stack Web Development Intern (Dec 2022 – Jan 2023)
+                </h4>
+
+                <span>DevTown (formerly ShapeAI) <br>
+                  Remote</span>
+
+                <p class="timeline-text">
+                  • Worked with the team on the design, development, and
+                      Integration of API. • Optimised the Existing Code using
+                      Redux to eliminate multiplelevel props drilling.
+                      <br />
+                      • Worked on API Integration, Designing and Creating New
+                      Components Using ReactJS, React Styled Components.
+                </p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="skill">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="construct-outline"></ion-icon>
+              </div>
+              
+             
+              <h3 class="h3">Skills</h3>
+            </div>
+            <div class="skill-groups">
+              <div class="skill-group skill-group--backend">
+                <h4 class="h4 skill-group-title">Backend</h4>
+                <ul class="skill-list">
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/java.svg" alt="Java logo" />
+                    <p class="skill-name">Java</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/spring-boot.svg" alt="Spring Boot logo" />
+                    <p class="skill-name">Spring Boot</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/hibernate.svg" alt="Hibernate logo" />
+                    <p class="skill-name">Hibernate / JPA</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/nodejs.png" alt="NodeJs logo" />
+                    <p class="skill-name">NodeJs</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/ExpressJS.svg" alt="ExpressJs logo" />
+                    <p class="skill-name">ExpressJs</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/nestjs.png" alt="NestJs logo" />
+                    <p class="skill-name">NestJs</p>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="skill-group skill-group--databases">
+                <h4 class="h4 skill-group-title">Databases</h4>
+                <ul class="skill-list">
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/postgresql.svg" alt="PostgreSQL logo" />
+                    <p class="skill-name">PostgreSQL</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/mysql.png" alt="MySQL logo" />
+                    <p class="skill-name">MySQL</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/mongo-db.png" alt="MongoDB logo" />
+                    <p class="skill-name">MongoDB</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/sql.png" alt="SQL logo" />
+                    <p class="skill-name">SQL</p>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="skill-group skill-group--frontend">
+                <h4 class="h4 skill-group-title">Frontend</h4>
+                <ul class="skill-list">
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/react.png" alt="React logo" />
+                    <p class="skill-name">React.js</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/nextjs.svg" alt="Next.js logo" />
+                    <p class="skill-name">Next.js</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/HTML.svg" alt="Html logo" />
+                    <p class="skill-name">HTML</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/CSS.svg" alt="CSS logo" />
+                    <p class="skill-name">CSS</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/JS.svg" alt="JS logo" />
+                    <p class="skill-name">JavaScript</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/typescript.png" alt="TypeScript logo" />
+                    <p class="skill-name">TypeScript</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/tailwind.png" alt="Tailwindcss logo" />
+                    <p class="skill-name">Tailwindcss</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/Bootstrap.svg" alt="Bootstrap logo" />
+                    <p class="skill-name">Bootstrap</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/EJS.svg" alt="EJS logo" />
+                    <p class="skill-name">EJS</p>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="skill-group skill-group--cms">
+                <h4 class="h4 skill-group-title">CMS</h4>
+                <ul class="skill-list">
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/aem.svg" alt="Adobe Experience Manager logo" />
+                    <p class="skill-name">Adobe Experience Manager</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/aem-cloud.svg" alt="AEM as a Cloud Service logo" />
+                    <p class="skill-name">AEM as a Cloud Service</p>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="skill-group skill-group--ai">
+                <h4 class="h4 skill-group-title">AI Tools</h4>
+                <ul class="skill-list">
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/copilot.svg" alt="GitHub Copilot logo" />
+                    <p class="skill-name">GitHub Copilot</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/claude-code.svg" alt="Claude Code logo" />
+                    <p class="skill-name">Claude Code</p>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="skill-group skill-group--tools">
+                <h4 class="h4 skill-group-title">Tools &amp; Others</h4>
+                <ul class="skill-list">
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/git.png" alt="Git logo" />
+                    <p class="skill-name">Git</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/github.png" alt="Github logo" />
+                    <p class="skill-name">Github</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/docker.svg" alt="Docker logo" />
+                    <p class="skill-name">Docker</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/cloudflare.svg" alt="Cloudflare logo" />
+                    <p class="skill-name">Cloudflare</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/maven.svg" alt="Maven logo" />
+                    <p class="skill-name">Maven</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/postman.png" alt="Postman logo" />
+                    <p class="skill-name">Postman</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/visual-studio-code.png" alt="Visual Studio Code logo" />
+                    <p class="skill-name">VS Code</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/intellij.svg" alt="IntelliJ IDEA logo" />
+                    <p class="skill-name">IntelliJ IDEA</p>
+                  </li>
+                  <li class="Resume-skill-item" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                    <img src="./assets/images/skills/cpp.png" alt="C++ logo" />
+                    <p class="skill-name">C++</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- <div class="Download-resume">
+              <a href="https://bit.ly/sy1502resume" target="_blank">
+                <button class="Download-resume-btn">Download Resume.PDF</button>
+              </a>
+            </div> -->
+          </section>
+        </article>
+
+        <!--
+        - #PORTFOLIO
+      -->
+
+        <!-- <article class="portfolio" data-page="portfolio">  -->
+        <article class="portfolio">
+          <header>
+            <h2 class="h2 article-title">Portfolio</h2>
+          </header>
+
+          <section class="projects">
+            <ul class="filter-list">
+              <li class="filter-item">
+                <button class="active" data-filter-btn>All</button>
+              </li>
+
+              <li class="filter-item">
+                <button data-filter-btn>Web design</button>
+              </li>
+
+              <li class="filter-item">
+                <button data-filter-btn>Applications</button>
+              </li>
+
+              <li class="filter-item">
+                <button data-filter-btn>Web development</button>
+              </li>
+            </ul>
+
+            <div class="filter-select-box">
+              <button class="filter-select" data-select>
+                <div class="select-value" data-selecct-value>
+                  Select category
+                </div>
+
+                <div class="select-icon">
+                  <ion-icon name="chevron-down"></ion-icon>
+                </div>
+              </button>
+
+              <ul class="select-list">
+                <li class="select-item">
+                  <button data-select-item>All</button>
+                </li>
+
+                <li class="select-item">
+                  <button data-select-item>Web design</button>
+                </li>
+
+                <li class="select-item">
+                  <button data-select-item>Applications</button>
+                </li>
+
+                <li class="select-item">
+                  <button data-select-item>Web development</button>
+                </li>
+              </ul>
+            </div>
+
+            <ul class="project-list">
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a href="#">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="./assets/images/project-1.jpg"
+                      alt="finance"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Finance</h3>
+
+                  <p class="project-category">Web development</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a href="#">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="./assets/images/project-2.png"
+                      alt="orizon"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Orizon</h3>
+
+                  <p class="project-category">Web development</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web design"
+              >
+                <a href="#">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="./assets/images/project-3.jpg"
+                      alt="fundo"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Fundo</h3>
+
+                  <p class="project-category">Web design</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="applications"
+              >
+                <a href="#">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="./assets/images/project-4.png"
+                      alt="brawlhalla"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Brawlhalla</h3>
+
+                  <p class="project-category">Applications</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web design"
+              >
+                <a href="#">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="./assets/images/project-5.png"
+                      alt="dsm."
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">DSM.</h3>
+
+                  <p class="project-category">Web design</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web design"
+              >
+                <a href="#">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="./assets/images/project-6.png"
+                      alt="metaspark"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">MetaSpark</h3>
+
+                  <p class="project-category">Web design</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a href="#">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="./assets/images/project-7.png"
+                      alt="summary"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Summary</h3>
+
+                  <p class="project-category">Web development</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="applications"
+              >
+                <a href="#">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="./assets/images/project-8.jpg"
+                      alt="task manager"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Task Manager</h3>
+
+                  <p class="project-category">Applications</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a href="#">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="./assets/images/project-9.png"
+                      alt="arrival"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Arrival</h3>
+
+                  <p class="project-category">Web development</p>
+                </a>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <!--
+        - #BLOG
+      -->
+
+        <article class="blog" data-page="projects">
+          <header>
+            <h2 class="h2 article-title">Projects</h2>
+          </header>
+
+          <section class="blog-posts">
+            <ul class="blog-posts-list">
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="./assets/images/catchflix2.png"
+                      alt="CatchFlix 2.0"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Web-App</p>
+
+                      <span class="dot"></span>
+
+                      <time datetime="2026">Streaming</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      CatchFlix 2.0
+                    </h3>
+
+                    <p class="blog-text">
+                      🎬 A movie & TV streaming space built with Next.js and the TMDB API — browse trending titles and find where to watch. Migrated to Cloudflare Workers/Pages after a traffic spike outgrew Vercel's free tier, with a proxy layer that keeps the app working on networks that block the TMDB API. (Private repo)
+                    </p>
+                    <div class="Project-btn">
+                     <button class="Preview-btn" data-modal-open-btn onClick="parent.open('https://catchflix.online')"><ion-icon name="open-outline"></ion-icon> Preview</button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="./assets/images/crowdquery.jpeg"
+                      alt="CrowdQuery"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Web-App</p>
+
+                      <span class="dot"></span>
+
+                      <time datetime="2025">Anonymous Q&A + Polling Platform</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      CrowdQuery
+                    </h3>
+
+                    <p class="blog-text">
+                      🗳️ A Reddit-style platform where users post anonymous questions, upvote/downvote, run polls, and organize discussions into channels. Spring Boot backend (controller–service–repository) with a Next.js frontend, Google auth with anonymous usernames, and role-based access. Deployed on an Azure VM with Docker and Nginx.
+                    </p>
+                    <div class="Project-btn">
+                     <button class="Preview-btn" data-modal-open-btn onClick="parent.open('https://crowdquery.vercel.app')"><ion-icon name="open-outline"></ion-icon> Preview</button>
+                    <button class="Gitub-btn" data-modal-open-btn onClick="parent.open('https://github.com/shashanky1502/crowdquery-frontend')"><ion-icon name="code-slash-outline"></ion-icon>Github</button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="./assets/images/real-time-project.png"
+                      alt="Design conferences in 2022"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Web-App</p>
+
+                      <span class="dot"></span>
+
+                      <time datetime="2022-02-23">Online Food Ordering Website</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      Real-Time Ordering Application
+                    </h3>
+
+                    <p class="blog-text">
+                      🍕 An online food ordering website with real-time order tracking and notifications over Socket.io. Uses Sessions & Cookies and JWT for authentication and authorization, has an admin dashboard for order status updates, and follows MVC with server-rendered EJS templates. Built with Node.js, Express, MongoDB and Tailwind CSS.
+                    </p>
+                    <div class="Project-btn">
+                     <button class="Preview-btn" data-modal-open-btn onClick="parent.open('https://real-timeorder.onrender.com')"><ion-icon name="open-outline"></ion-icon> Preview</button>
+                    <button class="Gitub-btn" data-modal-open-btn onClick="parent.open('https://github.com/shashanky1502/real-time-pizza-app')"><ion-icon name="code-slash-outline"></ion-icon>Github</button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="./assets/images/chat.png"
+                      alt="Design conferences in 2022"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Web-App</p>
+
+                      <span class="dot"></span>
+
+                      <time datetime="2022-02-23">Full Stack Chatting App</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      Talk-A-Tive
+                    </h3>
+
+                    <p class="blog-text">
+                    🧑‍💻Talk-a-tive is a Full Stack Chatting App 💬. Uses Socket.io for real time communication and stores user details in encrypted format in Mongo DB Database.
+                    </p>
+                    <div class="Project-btn">
+                     <button class="Preview-btn" data-modal-open-btn onClick="parent.open('https://github.com/shashanky1502/MERN-CHAT-APP')"><ion-icon name="open-outline"></ion-icon> Preview</button>
+                    <button class="Gitub-btn" data-modal-open-btn onClick="parent.open('https://github.com/shashanky1502/MERN-CHAT-APP')"><ion-icon name="code-slash-outline"></ion-icon>Github</button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="./assets/images/catchflix.jpeg"
+                      alt="CatchFlix"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Web-App</p>
+
+                      <span class="dot"></span>
+
+                      <time datetime="2025">Streaming</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      CatchFlix
+                    </h3>
+
+                    <p class="blog-text">
+                      🎥 The original CatchFlix build — a movie & TV streaming space powered by the TMDB API, kept live as the v1 release before the move to Cloudflare. (Private repo)
+                    </p>
+                  <div class="Project-btn">
+                   <button class="Preview-btn" data-modal-open-btn onClick="parent.open('https://catchflix.vercel.app/')"><ion-icon name="open-outline"></ion-icon> Preview</button>
+                  </div>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="./assets/images/weather_project.jpg"
+                      alt="Design conferences in 2022"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Web-App</p>
+
+                      <span class="dot"></span>
+
+                      <time datetime="2022-02-23">Weather App 🌦️</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      React-Weather-App
+                    </h3>
+
+                    <p class="blog-text">
+                      This Weather App 🌤️ is a web application that allows users to get current weather information for a specific location. By entering the name of a city, users can retrieve real-time weather data including temperature, weather condition, humidity, and more.
+                    </p>
+                    <div class="Project-btn">
+                     <button class="Preview-btn" data-modal-open-btn onClick="parent.open('https://github.com/shashanky1502/React-Weather-App')"><ion-icon name="open-outline"></ion-icon> Preview</button>
+                    <button class="Gitub-btn" data-modal-open-btn onClick="parent.open('https://github.com/shashanky1502/React-Weather-App')"><ion-icon name="code-slash-outline"></ion-icon>Github</button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="./assets/images/tasky.png"
+                      alt="Design conferences in 2022"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Web-App</p>
+
+                      <span class="dot"></span>
+
+                      <time datetime="2022-02-23">Task management website</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      TaskY
+                    </h3>
+
+                    <p class="blog-text">
+                      This is To-Do Task website 🎯This is a task management website, on this site you can add, delete or edit your task. 🎖 All of your task data is saved on your local storage.
+                    </p>
+                    <div class="Project-btn">
+                     <button class="Preview-btn" data-modal-open-btn onClick="parent.open('https://shashanky1502.github.io/TaskY/')"><ion-icon name="open-outline"></ion-icon> Preview</button>
+                    <button class="Gitub-btn" data-modal-open-btn onClick="parent.open('https://github.com/shashanky1502/TaskY')"><ion-icon name="code-slash-outline"></ion-icon>Github</button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="./assets/images/clock.png"
+                      alt="Design conferences in 2022"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Webpage</p>
+
+                      <span class="dot"></span>
+
+                      <time datetime="2022-02-23">Clock</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      Analog Clock
+                    </h3>
+
+                    <p class="blog-text">
+                      Analog clock using HTML CSS JS
+                    </p>
+                    <div class="Project-btn">
+                     <button class="Preview-btn" data-modal-open-btn onClick="parent.open('https://shashanky1502.github.io/clock')"><ion-icon name="open-outline"></ion-icon> Preview</button>
+                    <button class="Gitub-btn" data-modal-open-btn onClick="parent.open('https://github.com/shashanky1502/clock')"><ion-icon name="code-slash-outline"></ion-icon>Github</button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+
+              
+            </ul>
+          </section>
+        </article>
+
+        <!--
+        - #CONTACT
+      -->
+
+        <article class="contact" data-page="contact">
+          <header>
+            <h2 class="h2 article-title">Contact</h2>
+          </header>
+
+          <div class="location-text">
+            <ion-icon name="location-outline" class="location-icon"></ion-icon>
+            <p>I am based in New Delhi, India, and available for projects worldwide.</p>
+          </div>
+          <br>
+
+          <section class="mapbox" data-mapbox>
+            <figure>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d350207.583993688!2d77.20900000000001!3d28.6139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce31f8e8607dd%3A0x52c2b7494a3173f!2sNew%20Delhi%2C%20Delhi%2C%20India!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
+                width="400"
+                height="300"
+              ></iframe>
+            </figure>
+          </section>
+
+          <section class="Contact-form">
+            <h3 class="h3 form-title">Contact</h3>
+            <button class="form-btn" type="submit" onclick="parent.open('mailto:shashanky1502@gmail.com')">
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+          </section>
+
+          </section>
+
+          <!-- <section class="contact-form">
+            <h3 class="h3 form-title">Contact Form</h3>
+
+            <form action="#" class="form" data-form>
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  name="fullname"
+                  class="form-input"
+                  placeholder="Full name"
+                  required
+                  data-form-input
+                />
+
+                <input
+                  type="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="Email address"
+                  required
+                  data-form-input
+                />
+              </div>
+
+              <textarea
+                name="message"
+                class="form-input"
+                placeholder="Your Message"
+                required
+                data-form-input
+              ></textarea>
+
+              <button class="form-btn" type="submit" disabled data-form-btn>
+                <ion-icon name="paper-plane"></ion-icon>
+                <span>Send Message</span>
+              </button>
+            </form> -->
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <!--
+    - custom js link
+  -->
+    <script src="./assets/js/script.js"></script>
+
+    <!--
+    - ionicon link
+  -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+    <script type="text/javascript" src="assets/js/vanilla-tilt.js"></script>
+  </body>
+</html>
