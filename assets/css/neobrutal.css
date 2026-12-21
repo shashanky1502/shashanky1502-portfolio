@@ -132,9 +132,10 @@ article {
 .info-content .title:nth-of-type(3) { background: var(--nb-blue); }
 .info-content .title:nth-of-type(4) { background: var(--nb-mint); }
 
+/* sits on the card's top-right corner: card padding (15px) + border (2.5px) */
 .info_more-btn {
-  top: -2px;
-  right: -2px;
+  top: -17.5px;
+  right: -17.5px;
   background: var(--nb-yellow);
   color: var(--nb-ink);
   border: 2px solid var(--nb-ink);
@@ -584,7 +585,13 @@ article {
 }
 
 @media (min-width: 580px) {
-  .info_more-btn { top: -2px; right: -2px; }
+  /* card padding grows to 30px here */
+  .info_more-btn { top: -32.5px; right: -32.5px; }
+}
+
+@media (min-width: 580px) and (max-width: 1249px) {
+  /* keep the name clear of the corner button */
+  .info-content { padding-top: 14px; }
 }
 
 @media (min-width: 1024px) {
